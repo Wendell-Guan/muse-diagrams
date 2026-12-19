@@ -45,8 +45,8 @@
 <rect x="300" y="870" width="530" height="120" rx="14" fill="#fff8ec" stroke="#8a5a12" stroke-width="1.5"/>
 <text x="565.0" y="896" font-size="13" fill="#8a5a12" font-weight="700" text-anchor="middle" opacity="1">分享出口（外部可见）</text>
 <text x="565.0" y="914" font-size="10.5" fill="#6d6d75" font-weight="400" text-anchor="middle" opacity="1">一次性签名链接</text>
-<text x="314" y="938" font-size="10.5" fill="#6d6d75" font-weight="400" text-anchor="start" opacity="1">muse.ai/s/<code> 产物页</text>
-<text x="314" y="951" font-size="10.5" fill="#6d6d75" font-weight="400" text-anchor="start" opacity="1">muse.ai/share/m/<id> 消息页</text>
+<text x="314" y="938" font-size="10.5" fill="#6d6d75" font-weight="400" text-anchor="start" opacity="1">muse.ai/s/&lt;code&gt; 产物页</text>
+<text x="314" y="951" font-size="10.5" fill="#6d6d75" font-weight="400" text-anchor="start" opacity="1">muse.ai/share/m/&lt;id&gt; 消息页</text>
 <text x="314" y="964" font-size="10.5" fill="#6d6d75" font-weight="400" text-anchor="start" opacity="1">muse.ai/peer/accept# 邀请</text>
 <text x="318" y="962" font-size="10.5" fill="#8a6a3b" font-weight="400" text-anchor="start" opacity="1">别人拿到链接能看、但不能改参数；过期即失效</text>
 <rect x="1220" y="160" width="640" height="880" rx="18" fill="#faf7ff" stroke="#e3d6f7"/>
