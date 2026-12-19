@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="zh-CN">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Muse 链路图</title>
+<style>
+  :root{--line:#e9eaeb;--ink:#111112;--dim:#8e9093}
+  *{box-sizing:border-box}
+  body{margin:0;background:#fcfcfc;color:var(--ink);font:14px/1.6 -apple-system,"Segoe UI","PingFang SC",sans-serif}
+  header{position:sticky;top:0;background:#fff;border-bottom:1px solid var(--line);padding:10px 14px;display:flex;gap:10px;align-items:center;flex-wrap:wrap;z-index:9}
+  header b{font-size:13px}
+  header a,header button{border:1px solid var(--line);background:#f3f4f5;border-radius:999px;padding:4px 12px;font-size:12px;color:var(--ink);text-decoration:none;cursor:pointer}
+  .hint{margin-left:auto;color:var(--dim);font-size:12px}
+  main{padding:14px}
+  section{margin-bottom:34px}
+  h2{font-size:15px;margin:6px 0 10px}
+  .frame{overflow:auto;border:1px solid var(--line);border-radius:12px;background:#fcfcfc}
+  img{display:block;transform-origin:top left}
+  footer{padding:16px 14px 40px;color:var(--dim);font-size:12px}
+</style></head>
+<body>
+<header>
+  <b>Muse 链路图</b>
+  <a href="#d1">指令全链路</a>
+  <a href="#d2">节奏 / 消息流</a>
+  <button onclick="z(1.15)">放大</button>
+  <button onclick="z(0.87)">缩小</button>
+  <span class="hint">可横向拖动；灰字是「为什么」</span>
+</header>
+<main>
+  <section id="d1">
+    <h2>图 1 · 一条指令的全链路（含两道闸与降级）</h2>
+    <div class="frame"><img src="flow-1.svg" alt="指令全链路"></div>
+  </section>
+  <section id="d2">
+    <h2>图 2 · 节奏：两条消息可以同时在飞（对比 ChatGPT）</h2>
+    <div class="frame"><img src="flow-2.svg" alt="节奏对比"></div>
+  </section>
+</main>
+<footer>由 v20.0.0.22.143 反编译常量与结构整理；不含 Meta 代码，只有事实描述与自绘图形。</footer>
+<script>
+  let k = 1;
+  const imgs = [...document.querySelectorAll('img')];
+  function z(d){ k = Math.min(2.2, Math.max(0.4, k*d)); imgs.forEach(i => i.style.transform = `scale(${k})`); }
+</script>
+</body></html>
