@@ -1,0 +1,128 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2760" height="1500" viewBox="0 0 2760 1500" font-family="-apple-system,Segoe UI,PingFang SC,Microsoft YaHei,sans-serif">
+<rect width="2760" height="1500" fill="#fcfcfc"/>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#a8a8ae"/></marker></defs>
+<text x="40" y="56" font-size="30" font-weight="700" fill="#111112">一条指令的全链路</text>
+<text x="40" y="88" font-size="14" fill="#5c5c5e">每个黄框都是一次“拦住你”的机会；灰字是这一步为什么存在。</text>
+<text x="40" y="112" font-size="14" fill="#5c5c5e">手机永不做判断，只下指令、看、接管；判断全在云端。</text>
+<text x="40" y="150" font-size="12.5" fill="#8e9093">蓝=起点　黄=闸门　红=降级　绿=正常结束</text>
+<rect x="40" y="190" width="2680" height="228" rx="16" fill="#eaf1ff"/>
+<text x="64" y="222" font-size="14" font-weight="700" fill="#0b57c4">手机（遥控器）</text>
+<rect x="40" y="434" width="2680" height="228" rx="16" fill="#f5ecff"/>
+<text x="64" y="466" font-size="14" font-weight="700" fill="#6a3bb3">云端 Agent（判断）</text>
+<rect x="40" y="678" width="2680" height="228" rx="16" fill="#eaf9ef"/>
+<text x="64" y="710" font-size="14" font-weight="700" fill="#177a37">VM（隔离干活）</text>
+<rect x="40" y="922" width="2680" height="228" rx="16" fill="#fff6e6"/>
+<text x="64" y="954" font-size="14" font-weight="700" fill="#8a5a12">桌面节点（本机）</text>
+<rect x="40" y="1166" width="2680" height="228" rx="16" fill="#f1f1f3"/>
+<text x="64" y="1198" font-size="14" font-weight="700" fill="#4a4a4e">存储（写入点）</text>
+<rect x="264.0" y="249.0" width="180" height="126" rx="16" fill="#0b57c4" stroke="#ffffff" stroke-width="1.6"/>
+<text x="354.0" y="304.0" font-size="12" font-weight="700" fill="#ffffff" text-anchor="middle">
+<tspan x="354.0" dy="0">输入并落本地</tspan>
+</text>
+<text x="354.0" y="338.0" font-size="10.5" fill="#7c7c84" text-anchor="middle">先给反馈，网络慢也不卡；留</text>
+<text x="354.0" y="351.5" font-size="10.5" fill="#7c7c84" text-anchor="middle">pending 记录，App</text>
+<text x="354.0" y="367.0" font-size="10" font-family="ui-monospace,monospace" fill="#ffffff" opacity="0.7" text-anchor="middle">message(pending)</text>
+<rect x="472.0" y="249.0" width="180" height="126" rx="16" fill="#ffffff" stroke="#111112" stroke-width="1.6"/>
+<text x="562.0" y="304.0" font-size="12" font-weight="700" fill="#111112" text-anchor="middle">
+<tspan x="562.0" dy="0">发</tspan>
+<tspan x="562.0" dy="14">chat.stream</tspan>
+</text>
+<text x="562.0" y="338.0" font-size="10.5" fill="#7c7c84" text-anchor="middle">带 requestId：重发了也</text>
+<text x="562.0" y="351.5" font-size="10.5" fill="#7c7c84" text-anchor="middle">只执行一次</text>
+<text x="562.0" y="367.0" font-size="10" font-family="ui-monospace,monospace" fill="#111112" opacity="0.7" text-anchor="middle">pending_invoke</text>
+<rect x="680.0" y="493.0" width="180" height="126" rx="16" fill="#fff8ec" stroke="#8a5a12" stroke-width="1.6" stroke-dasharray="6 4"/>
+<text x="770.0" y="548.0" font-size="12" font-weight="700" fill="#8a5a12" text-anchor="middle">
+<tspan x="770.0" dy="0">Noise 握手 +</tspan>
+<tspan x="770.0" dy="14">主机证明</tspan>
+</text>
+<text x="770.0" y="582.0" font-size="10.5" fill="#7c7c84" text-anchor="middle">验身 + 商量暗号，公共</text>
+<text x="770.0" y="595.5" font-size="10.5" fill="#7c7c84" text-anchor="middle">WiFi 被截包也看不懂</text>
+<text x="770.0" y="611.0" font-size="10" font-family="ui-monospace,monospace" fill="#8a5a12" opacity="0.7" text-anchor="middle">传输层</text>
+<rect x="888.0" y="493.0" width="180" height="126" rx="16" fill="#ffffff" stroke="#111112" stroke-width="1.6"/>
+<text x="978.0" y="548.0" font-size="12" font-weight="700" fill="#111112" text-anchor="middle">
+<tspan x="978.0" dy="0">按能力快照裁工具</tspan>
+</text>
+<text x="978.0" y="582.0" font-size="10.5" fill="#7c7c84" text-anchor="middle">没开相机就不给相机工具，少一次凭</text>
+<text x="978.0" y="595.5" font-size="10.5" fill="#7c7c84" text-anchor="middle">空失败</text>
+<text x="978.0" y="611.0" font-size="10" font-family="ui-monospace,monospace" fill="#111112" opacity="0.7" text-anchor="middle">capability</text>
+<rect x="1096.0" y="493.0" width="180" height="126" rx="16" fill="#ffffff" stroke="#111112" stroke-width="1.6"/>
+<text x="1186.0" y="548.0" font-size="12" font-weight="700" fill="#111112" text-anchor="middle">
+<tspan x="1186.0" dy="0">模型选工具</tspan>
+</text>
+<text x="1186.0" y="582.0" font-size="10.5" fill="#7c7c84" text-anchor="middle">工具说明里写着何时必须调、超时别</text>
+<text x="1186.0" y="595.5" font-size="10.5" fill="#7c7c84" text-anchor="middle">重发</text>
+<rect x="1304.0" y="249.0" width="180" height="126" rx="16" fill="#fff8ec" stroke="#8a5a12" stroke-width="1.6" stroke-dasharray="6 4"/>
+<text x="1394.0" y="304.0" font-size="12" font-weight="700" fill="#8a5a12" text-anchor="middle">
+<tspan x="1394.0" dy="0">闸门 A：系统权限</tspan>
+</text>
+<text x="1394.0" y="338.0" font-size="10.5" fill="#7c7c84" text-anchor="middle">缺发短信权限就当场拉授权，这层骗</text>
+<text x="1394.0" y="351.5" font-size="10.5" fill="#7c7c84" text-anchor="middle">不过去</text>
+<text x="1394.0" y="367.0" font-size="10" font-family="ui-monospace,monospace" fill="#8a5a12" opacity="0.7" text-anchor="middle">系统侧</text>
+<rect x="1512.0" y="249.0" width="180" height="126" rx="16" fill="#fff8ec" stroke="#8a5a12" stroke-width="1.6" stroke-dasharray="6 4"/>
+<text x="1602.0" y="304.0" font-size="12" font-weight="700" fill="#8a5a12" text-anchor="middle">
+<tspan x="1602.0" dy="0">闸门 B：人工审批</tspan>
+</text>
+<text x="1602.0" y="338.0" font-size="10.5" fill="#7c7c84" text-anchor="middle">允许/询问/拒绝；敏感动作不给“</text>
+<text x="1602.0" y="351.5" font-size="10.5" fill="#7c7c84" text-anchor="middle">始终”，超时 120s 算拒</text>
+<text x="1602.0" y="367.0" font-size="10" font-family="ui-monospace,monospace" fill="#8a5a12" opacity="0.7" text-anchor="middle">approval / permission</text>
+<rect x="1720.0" y="249.0" width="180" height="126" rx="16" fill="#fdeef0" stroke="#c01f37" stroke-width="1.6"/>
+<text x="1810.0" y="304.0" font-size="12" font-weight="700" fill="#c01f37" text-anchor="middle">
+<tspan x="1810.0" dy="0">被拒 → 降级</tspan>
+</text>
+<text x="1810.0" y="338.0" font-size="10.5" fill="#7c7c84" text-anchor="middle">改成可点通知或草稿卡，模型拿到半</text>
+<text x="1810.0" y="351.5" font-size="10.5" fill="#7c7c84" text-anchor="middle">成品语义能接着解释</text>
+<text x="1810.0" y="367.0" font-size="10" font-family="ui-monospace,monospace" fill="#c01f37" opacity="0.7" text-anchor="middle">approval(denied)</text>
+<rect x="1928.0" y="981.0" width="180" height="126" rx="16" fill="#ffffff" stroke="#111112" stroke-width="1.6"/>
+<text x="2018.0" y="1036.0" font-size="12" font-weight="700" fill="#111112" text-anchor="middle">
+<tspan x="2018.0" dy="0">真的执行</tspan>
+</text>
+<text x="2018.0" y="1070.0" font-size="10.5" fill="#7c7c84" text-anchor="middle">打电话 / 写文件 /</text>
+<text x="2018.0" y="1083.5" font-size="10.5" fill="#7c7c84" text-anchor="middle">开应用；每次带</text>
+<text x="2018.0" y="1099.0" font-size="10" font-family="ui-monospace,monospace" fill="#111112" opacity="0.7" text-anchor="middle">操作日志</text>
+<rect x="2136.0" y="249.0" width="180" height="126" rx="16" fill="#ffffff" stroke="#111112" stroke-width="1.6"/>
+<text x="2226.0" y="304.0" font-size="12" font-weight="700" fill="#111112" text-anchor="middle">
+<tspan x="2226.0" dy="0">回执（成功失败都回）</tspan>
+</text>
+<text x="2226.0" y="338.0" font-size="10.5" fill="#7c7c84" text-anchor="middle">没回执模型只能猜；重复回执按</text>
+<text x="2226.0" y="351.5" font-size="10.5" fill="#7c7c84" text-anchor="middle">requestId 丢掉</text>
+<text x="2226.0" y="367.0" font-size="10" font-family="ui-monospace,monospace" fill="#111112" opacity="0.7" text-anchor="middle">pending 清账</text>
+<rect x="2344.0" y="493.0" width="180" height="126" rx="16" fill="#ffffff" stroke="#111112" stroke-width="1.6"/>
+<text x="2434.0" y="548.0" font-size="12" font-weight="700" fill="#111112" text-anchor="middle">
+<tspan x="2434.0" dy="0">继续推理或收尾</tspan>
+</text>
+<text x="2434.0" y="582.0" font-size="10.5" fill="#7c7c84" text-anchor="middle">再调一个、给结论、出卡片</text>
+<rect x="2552.0" y="249.0" width="180" height="126" rx="16" fill="#ecfaF1" stroke="#177a37" stroke-width="1.6"/>
+<text x="2642.0" y="304.0" font-size="12" font-weight="700" fill="#177a37" text-anchor="middle">
+<tspan x="2642.0" dy="0">消息落地</tspan>
+</text>
+<text x="2642.0" y="338.0" font-size="10.5" fill="#7c7c84" text-anchor="middle">前台看着就只更新界面，不弹通知</text>
+<text x="2642.0" y="367.0" font-size="10" font-family="ui-monospace,monospace" fill="#177a37" opacity="0.7" text-anchor="middle">message(assistant)</text>
+<rect x="1512.0" y="737.0" width="180" height="126" rx="16" fill="#ffffff" stroke="#111112" stroke-width="1.6"/>
+<text x="1602.0" y="792.0" font-size="12" font-weight="700" fill="#111112" text-anchor="middle">
+<tspan x="1602.0" dy="0">要登录/装东西 → 租</tspan>
+<tspan x="1602.0" dy="14">VM</tspan>
+</text>
+<text x="1602.0" y="826.0" font-size="10.5" fill="#7c7c84" text-anchor="middle">带算力档位和有效期，先占位再干活</text>
+<text x="1602.0" y="855.0" font-size="10" font-family="ui-monospace,monospace" fill="#111112" opacity="0.7" text-anchor="middle">lease_vm</text>
+<rect x="1928.0" y="737.0" width="180" height="126" rx="16" fill="#fff8ec" stroke="#8a5a12" stroke-width="1.6" stroke-dasharray="6 4"/>
+<text x="2018.0" y="792.0" font-size="12" font-weight="700" fill="#8a5a12" text-anchor="middle">
+<tspan x="2018.0" dy="0">接管冲突检查</tspan>
+</text>
+<text x="2018.0" y="826.0" font-size="10.5" fill="#7c7c84" text-anchor="middle">你抢控制 → agent 转只读</text>
+<text x="2018.0" y="855.0" font-size="10" font-family="ui-monospace,monospace" fill="#8a5a12" opacity="0.7" text-anchor="middle">takeover_id</text>
+<path d="M 354.0 312.0 C 424.0 278.0, 492.0 346.0, 562.0 312.0" fill="none" stroke="#a8a8ae" stroke-width="1.6" marker-end="url(#a)"/>
+<path d="M 562.0 312.0 C 632.0 346.0, 700.0 522.0, 770.0 556.0" fill="none" stroke="#a8a8ae" stroke-width="1.6" stroke-dasharray="6 4" marker-end="url(#a)"/>
+<path d="M 770.0 556.0 C 840.0 522.0, 908.0 590.0, 978.0 556.0" fill="none" stroke="#a8a8ae" stroke-width="1.6" marker-end="url(#a)"/>
+<path d="M 978.0 556.0 C 1048.0 522.0, 1116.0 590.0, 1186.0 556.0" fill="none" stroke="#a8a8ae" stroke-width="1.6" marker-end="url(#a)"/>
+<path d="M 1186.0 556.0 C 1256.0 522.0, 1324.0 346.0, 1394.0 312.0" fill="none" stroke="#a8a8ae" stroke-width="1.6" stroke-dasharray="6 4" marker-end="url(#a)"/>
+<path d="M 1394.0 312.0 C 1464.0 278.0, 1532.0 346.0, 1602.0 312.0" fill="none" stroke="#a8a8ae" stroke-width="1.6" marker-end="url(#a)"/>
+<path d="M 1602.0 312.0 C 1672.0 278.0, 1740.0 346.0, 1810.0 312.0" fill="none" stroke="#a8a8ae" stroke-width="1.6" marker-end="url(#a)"/>
+<path d="M 1602.0 312.0 C 1672.0 346.0, 1948.0 1010.0, 2018.0 1044.0" fill="none" stroke="#a8a8ae" stroke-width="1.6" stroke-dasharray="6 4" marker-end="url(#a)"/>
+<path d="M 1810.0 312.0 C 1880.0 278.0, 2156.0 346.0, 2226.0 312.0" fill="none" stroke="#a8a8ae" stroke-width="1.6" marker-end="url(#a)"/>
+<path d="M 2018.0 1044.0 C 2088.0 1010.0, 2156.0 346.0, 2226.0 312.0" fill="none" stroke="#a8a8ae" stroke-width="1.6" stroke-dasharray="6 4" marker-end="url(#a)"/>
+<path d="M 2226.0 312.0 C 2296.0 346.0, 2364.0 522.0, 2434.0 556.0" fill="none" stroke="#a8a8ae" stroke-width="1.6" stroke-dasharray="6 4" marker-end="url(#a)"/>
+<path d="M 2434.0 556.0 C 2504.0 522.0, 2572.0 346.0, 2642.0 312.0" fill="none" stroke="#a8a8ae" stroke-width="1.6" stroke-dasharray="6 4" marker-end="url(#a)"/>
+<path d="M 1602.0 312.0 C 1672.0 346.0, 1532.0 766.0, 1602.0 800.0" fill="none" stroke="#a8a8ae" stroke-width="1.6" stroke-dasharray="6 4" marker-end="url(#a)"/>
+<path d="M 1602.0 800.0 C 1672.0 766.0, 1948.0 834.0, 2018.0 800.0" fill="none" stroke="#a8a8ae" stroke-width="1.6" marker-end="url(#a)"/>
+<path d="M 2018.0 800.0 C 2088.0 766.0, 2156.0 346.0, 2226.0 312.0" fill="none" stroke="#a8a8ae" stroke-width="1.6" stroke-dasharray="6 4" marker-end="url(#a)"/>
+</svg>
