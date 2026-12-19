@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1680" height="1120" viewBox="0 0 1680 1120" font-family="-apple-system,Segoe UI,PingFang SC,Microsoft YaHei,sans-serif">
+<rect width="1680" height="1120" fill="#fcfcfc"/>
+<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#a8a8ae"/></marker></defs>
+<text x="40" y="52" font-size="30" fill="#111112" font-weight="700" text-anchor="start">节奏：两条消息可以同时在飞</text>
+<text x="40" y="84" font-size="14" fill="#5c5c5e" font-weight="400" text-anchor="start">左边是 ChatGPT 那种「提交—等待」，右边是 Muse 的「消息流」。灰字是让它成立的那几个机制。</text>
+<rect x="40" y="120" width="330" height="300" rx="16" fill="#fff5f5" stroke="#f0c9cf"/>
+<text x="64" y="152" font-size="15" fill="#c01f37" font-weight="700" text-anchor="start">ChatGPT：一条锁一条</text>
+<rect x="64" y="180" width="282" height="34" rx="10" fill="#eef3ff" stroke="#e2e2e6"/>
+<text x="80" y="202" font-size="12.5" fill="#3a3a3e" font-weight="400" text-anchor="start">你发第 1 句</text>
+<rect x="64" y="226" width="282" height="34" rx="10" fill="#e6e6e8" stroke="#e2e2e6"/>
+<text x="80" y="248" font-size="12.5" fill="#3a3a3e" font-weight="400" text-anchor="start">输入框变灰，等</text>
+<rect x="64" y="272" width="282" height="34" rx="10" fill="#eef3ff" stroke="#e2e2e6"/>
+<text x="80" y="294" font-size="12.5" fill="#3a3a3e" font-weight="400" text-anchor="start">它答完，解锁</text>
+<rect x="64" y="318" width="282" height="34" rx="10" fill="#eef3ff" stroke="#e2e2e6"/>
+<text x="80" y="340" font-size="12.5" fill="#3a3a3e" font-weight="400" text-anchor="start">你才能发第 2 句</text>
+<text x="64" y="380" font-size="11.5" fill="#8a5a60" font-weight="400" text-anchor="start">第 2 句被挡在门外：想说「对了还有一点」得等它讲完。</text>
+<rect x="410" y="120" width="560" height="880" rx="16" fill="#f7fbff" stroke="#cfe2ff"/>
+<text x="434" y="152" font-size="15" fill="#0b57c4" font-weight="700" text-anchor="start">Muse：发一条入队一条</text>
+<text x="434" y="176" font-size="12" fill="#5b7ba8" font-weight="400" text-anchor="start">输入框永远可用；每条回复挂在它回的那条消息上</text>
+<line x1="470" y1="205" x2="470" y2="960" stroke="#c8d7ea" stroke-width="1.5" stroke-dasharray="4 4"/>
+<text x="452" y="218" font-size="10" fill="#8aa6c6" font-weight="400" text-anchor="end">时间</text>
+<rect x="492" y="222" width="196" height="36" rx="12" fill="#111112"/>
+<text x="590" y="244" font-size="12" fill="#fff" font-weight="600" text-anchor="middle">①「帮我看看这个报价单」</text>
+<text x="700" y="236" font-size="10.5" fill="#8aa6c6" font-weight="400" text-anchor="start">写入 message(pending)</text>
+<rect x="492" y="284" width="196" height="32" rx="12" fill="#f2f4f6" stroke="#0d7a3f" stroke-opacity="0.5"/>
+<text x="590" y="304" font-size="11.5" fill="#0d7a3f" font-weight="600" text-anchor="middle">打字光标出现</text>
+<text x="700" y="296" font-size="10.5" fill="#5f8a6e" font-weight="400" text-anchor="start">hatch-streaming-cursor 挂在①上</text>
+<rect x="492" y="332" width="196" height="36" rx="12" fill="#111112"/>
+<text x="590" y="354" font-size="12" fill="#fff" font-weight="600" text-anchor="middle">②「对了，顺手查下汇率」</text>
+<text x="700" y="346" font-size="10.5" fill="#8aa6c6" font-weight="400" text-anchor="start">不等回复即可发，canSend 一直 true</text>
+<rect x="492" y="454" width="196" height="32" rx="12" fill="#e9f7ee" stroke="#0d7a3f" stroke-opacity="0.5"/>
+<text x="590" y="474" font-size="11.5" fill="#0d7a3f" font-weight="600" text-anchor="middle">回①：边框、单价逐字出</text>
+<text x="700" y="466" font-size="10.5" fill="#5f8a6e" font-weight="400" text-anchor="start">streamingMessageId = ①</text>
+<rect x="492" y="522" width="196" height="36" rx="12" fill="#111112"/>
+<text x="590" y="544" font-size="12" fill="#fff" font-weight="600" text-anchor="middle">③换个话题「明天几点的会」</text>
+<text x="700" y="536" font-size="10.5" fill="#8aa6c6" font-weight="400" text-anchor="start">另起 side chat，主线不打断</text>
+<rect x="492" y="594" width="196" height="32" rx="12" fill="#e9f7ee" stroke="#0d7a3f" stroke-opacity="0.5"/>
+<text x="590" y="614" font-size="11.5" fill="#0d7a3f" font-weight="600" text-anchor="middle">回②：汇率结果</text>
+<text x="700" y="606" font-size="10.5" fill="#5f8a6e" font-weight="400" text-anchor="start">streamingUserMessageId = ②</text>
+<rect x="492" y="672" width="196" height="36" rx="12" fill="#111112"/>
+<text x="590" y="694" font-size="12" fill="#fff" font-weight="600" text-anchor="middle">撤回②并重发</text>
+<text x="700" y="686" font-size="10.5" fill="#8aa6c6" font-weight="400" text-anchor="start">只取消②这一条，不影响①</text>
+<rect x="492" y="764" width="196" height="32" rx="12" fill="#e9f7ee" stroke="#0d7a3f" stroke-opacity="0.5"/>
+<text x="590" y="784" font-size="11.5" fill="#0d7a3f" font-weight="600" text-anchor="middle">回②（新版）</text>
+<text x="700" y="776" font-size="10.5" fill="#5f8a6e" font-weight="400" text-anchor="start">同一条消息两个流互不覆盖</text>
+<rect x="492" y="844" width="196" height="32" rx="12" fill="#e9f7ee" stroke="#177a37" stroke-opacity="0.5"/>
+<text x="590" y="864" font-size="11.5" fill="#177a37" font-weight="600" text-anchor="middle">① 收尾：给出表格卡片</text>
+<text x="700" y="856" font-size="10.5" fill="#5f8a6e" font-weight="400" text-anchor="start">消息落库，未读清</text>
+<path d="M 690 540 C 760 540, 760 620, 830 620" fill="none" stroke="#a8a8ae" stroke-dasharray="5 4" marker-end="url(#ar)"/>
+<rect x="836" y="598" width="112" height="44" rx="10" fill="#fff8ec" stroke="#e0c48a"/>
+<text x="892" y="618" font-size="11.5" fill="#8a5a12" font-weight="600" text-anchor="middle">侧聊（side chat）</text>
+<text x="892" y="633" font-size="10" fill="#a8875a" font-weight="400" text-anchor="middle">话题隔离，可归档</text>
+<rect x="1010" y="120" width="630" height="880" rx="16" fill="#fff" stroke="#e9eaeb"/>
+<text x="1034" y="152" font-size="15" fill="#111112" font-weight="700" text-anchor="start">让这套成立的 6 个机制</text>
+<rect x="1034" y="190" width="582" height="96" rx="12" fill="#f8f9fa" stroke="#eceef0"/>
+<text x="1054" y="216" font-size="13" fill="#111112" font-weight="700" text-anchor="start">pending 消息位</text>
+<text x="1054" y="238" font-size="11.5" fill="#6d6d75" font-weight="400" text-anchor="start">消息是「待发」不是「提交中」，用 CAS 更新，发送不持全局锁</text>
+<rect x="1034" y="308" width="582" height="96" rx="12" fill="#f8f9fa" stroke="#eceef0"/>
+<text x="1054" y="334" font-size="13" fill="#111112" font-weight="700" text-anchor="start">按消息分桶的流</text>
+<text x="1054" y="356" font-size="11.5" fill="#6d6d75" font-weight="400" text-anchor="start">streamingState 记 streamingMessageId /</text>
+<text x="1054" y="370" font-size="11.5" fill="#6d6d75" font-weight="400" text-anchor="start">streamingUserMessageId，两条流互不覆盖</text>
+<rect x="1034" y="426" width="582" height="96" rx="12" fill="#f8f9fa" stroke="#eceef0"/>
+<text x="1054" y="452" font-size="13" fill="#111112" font-weight="700" text-anchor="start">canSend 派生状态</text>
+<text x="1054" y="474" font-size="11.5" fill="#6d6d75" font-weight="400" text-anchor="start">从「忙/闲」布尔改成持续计算，永不为等回答而锁输入</text>
+<rect x="1034" y="544" width="582" height="96" rx="12" fill="#f8f9fa" stroke="#eceef0"/>
+<text x="1054" y="570" font-size="13" fill="#111112" font-weight="700" text-anchor="start">行内打字光标</text>
+<text x="1054" y="592" font-size="11.5" fill="#6d6d75" font-weight="400" text-anchor="start">「正在说」是可见状态，不是整屏遮罩</text>
+<rect x="1034" y="662" width="582" height="96" rx="12" fill="#f8f9fa" stroke="#eceef0"/>
+<text x="1054" y="688" font-size="13" fill="#111112" font-weight="700" text-anchor="start">每会话草稿</text>
+<text x="1054" y="710" font-size="11.5" fill="#6d6d75" font-weight="400" text-anchor="start">cachedText 按 session 存，切走切回不丢</text>
+<rect x="1034" y="780" width="582" height="96" rx="12" fill="#f8f9fa" stroke="#eceef0"/>
+<text x="1054" y="806" font-size="13" fill="#111112" font-weight="700" text-anchor="start">侧聊</text>
+<text x="1054" y="828" font-size="11.5" fill="#6d6d75" font-weight="400" text-anchor="start">真换话题开新线程，主线不被打断，可归档</text>
+<rect x="40" y="1000" width="1600" height="76" rx="14" fill="#f3f4f5" stroke="#e9eaeb"/>
+<text x="64" y="1030" font-size="13" fill="#111112" font-weight="700" text-anchor="start">一句话区别：</text>
+<text x="150" y="1030" font-size="13" fill="#4a4a4e" font-weight="400" text-anchor="start">ChatGPT 把「轮次」当单位，一轮结束才能开下一轮；Muse 把「消息」当单位，轮次只是消息的堆叠，所以能边说边发。</text>
+<text x="64" y="1054" font-size="12.5" fill="#7c7c84" font-weight="400" text-anchor="start">代价：必须按消息记账（哪条回复哪条）、可单条取消、草稿按会话隔离，否则会出现串话和丢消息。</text>
+</svg>
