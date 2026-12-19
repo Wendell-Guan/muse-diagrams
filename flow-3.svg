@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1900" height="1180" viewBox="0 0 1900 1180" font-family="-apple-system,Segoe UI,PingFang SC,Microsoft YaHei,sans-serif">
+<rect width="1900" height="1180" fill="#fcfcfc"/>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#9aa0a6"/></marker></defs>
+<text x="40" y="54" font-size="30" fill="#111112" font-weight="700" text-anchor="start" opacity="1">多设备架构：谁下判断、谁动手、数据往哪走</text>
+<text x="40" y="86" font-size="14" fill="#5c5c5e" font-weight="400" text-anchor="start" opacity="1">手机只是遥控器；桌面是自己名下的节点；VM 是一次性手套；判断全在云。虚线是信任边界，跨过去的东西都要验身。</text>
+<line x1="1180" y1="130" x2="1180" y2="1010" stroke="#c01f37" stroke-width="1.6" stroke-dasharray="8 6" opacity="0.55"/>
+<rect x="1104" y="120" width="152" height="26" rx="13" fill="#fdeef0" stroke="#f0c6cc"/>
+<text x="1180" y="138" font-size="12" fill="#c01f37" font-weight="700" text-anchor="middle" opacity="1">信任边界</text>
+<rect x="40" y="160" width="1040" height="880" rx="18" fill="#f7faff" stroke="#d6e4f7"/>
+<text x="64" y="194" font-size="14" fill="#0b57c4" font-weight="700" text-anchor="start" opacity="1">你的设备（每个都是独立节点，可单独解除授权）</text>
+<rect x="300" y="240" width="230" height="150" rx="14" fill="#fff" stroke="#0b57c4" stroke-width="1.5"/>
+<text x="415.0" y="266" font-size="13" fill="#0b57c4" font-weight="700" text-anchor="middle" opacity="1">手机（主控）</text>
+<text x="415.0" y="284" font-size="10.5" fill="#6d6d75" font-weight="400" text-anchor="middle" opacity="1">android / ios</text>
+<text x="314" y="308" font-size="10.5" fill="#6d6d75" font-weight="400" text-anchor="start" opacity="1">74 条受控命令</text>
+<text x="314" y="321" font-size="10.5" fill="#6d6d75" font-weight="400" text-anchor="start" opacity="1">10 类数据源差分</text>
+<text x="314" y="334" font-size="10.5" fill="#6d6d75" font-weight="400" text-anchor="start" opacity="1">审批卡片 · 通知 · 接管</text>
+<text x="320" y="360" font-size="10.5" fill="#5b7ba8" font-weight="400" text-anchor="start" opacity="1">只下指令、看画面、批动作；从不做判断</text>
+<rect x="600" y="240" width="230" height="150" rx="14" fill="#fff" stroke="#8a5a12" stroke-width="1.5"/>
+<text x="715.0" y="266" font-size="13" fill="#8a5a12" font-weight="700" text-anchor="middle" opacity="1">桌面节点</text>
+<text x="715.0" y="284" font-size="10.5" fill="#6d6d75" font-weight="400" text-anchor="middle" opacity="1">windows / macos</text>
+<text x="614" y="308" font-size="10.5" fill="#6d6d75" font-weight="400" text-anchor="start" opacity="1">文件读写 · 开应用</text>
+<text x="614" y="321" font-size="10.5" fill="#6d6d75" font-weight="400" text-anchor="start" opacity="1">窗口与截图</text>
+<text x="614" y="334" font-size="10.5" fill="#6d6d75" font-weight="400" text-anchor="start" opacity="1">输入注入</text>
+<text x="620" y="360" font-size="10.5" fill="#8a6a3b" font-weight="400" text-anchor="start" opacity="1">自己的机器，命令集与手机不同；数据可只留在本机</text>
+<rect x="900" y="240" width="150" height="150" rx="14" fill="#fff" stroke="#6a3bb3" stroke-width="1.5"/>
+<text x="975.0" y="266" font-size="13" fill="#6a3bb3" font-weight="700" text-anchor="middle" opacity="1">眼镜 / 手表</text>
+<text x="975.0" y="284" font-size="10.5" fill="#6d6d75" font-weight="400" text-anchor="middle" opacity="1">wearable</text>
+<text x="914" y="308" font-size="10.5" fill="#6d6d75" font-weight="400" text-anchor="start" opacity="1">语音入口</text>
+<text x="914" y="321" font-size="10.5" fill="#6d6d75" font-weight="400" text-anchor="start" opacity="1">通知转发</text>
+<text x="910" y="360" font-size="10.5" fill="#6a3bb3" font-weight="400" text-anchor="start" opacity="1">只做采集与播报</text>
+<rect x="300" y="480" width="530" height="150" rx="14" fill="#fff" stroke="#177a37" stroke-width="1.5"/>
+<text x="565.0" y="506" font-size="13" fill="#177a37" font-weight="700" text-anchor="middle" opacity="1">VM（一次性手套）</text>
+<text x="565.0" y="524" font-size="10.5" fill="#6d6d75" font-weight="400" text-anchor="middle" opacity="1">隔离环境 · 可租可弃</text>
+<text x="314" y="548" font-size="10.5" fill="#6d6d75" font-weight="400" text-anchor="start" opacity="1">租约 lease_vm · 档位 · 有效期</text>
+<text x="314" y="561" font-size="10.5" fill="#6d6d75" font-weight="400" text-anchor="start" opacity="1">VM 内 Chromium + sshd（SSH 令牌短命）</text>
+<text x="314" y="574" font-size="10.5" fill="#6d6d75" font-weight="400" text-anchor="start" opacity="1">noVNC 只推画面与操作</text>
+<text x="318" y="600" font-size="10.5" fill="#3f7a54" font-weight="400" text-anchor="start" opacity="1">要登录、要装东西、怕弄脏本机的活都放这儿；超时自动回收</text>
+<rect x="300" y="700" width="530" height="130" rx="14" fill="#f1f1f3" stroke="#4a4a4e" stroke-width="1.5"/>
+<text x="565.0" y="726" font-size="13" fill="#4a4a4e" font-weight="700" text-anchor="middle" opacity="1">本机存储</text>
+<text x="565.0" y="744" font-size="10.5" fill="#6d6d75" font-weight="400" text-anchor="middle" opacity="1">只在本机</text>
+<text x="314" y="768" font-size="10.5" fill="#6d6d75" font-weight="400" text-anchor="start" opacity="1">会话 / 消息 / 审批记录 / 待办调用</text>
+<text x="314" y="781" font-size="10.5" fill="#6d6d75" font-weight="400" text-anchor="start" opacity="1">数据源基线（短期）</text>
+<text x="314" y="794" font-size="10.5" fill="#6d6d75" font-weight="400" text-anchor="start" opacity="1">产物与截图缓存</text>
+<text x="318" y="800" font-size="10.5" fill="#6d6d75" font-weight="400" text-anchor="start" opacity="1">这里的读取不需要出网；解除节点授权后可整体清掉</text>
+<rect x="300" y="870" width="530" height="120" rx="14" fill="#fff8ec" stroke="#8a5a12" stroke-width="1.5"/>
+<text x="565.0" y="896" font-size="13" fill="#8a5a12" font-weight="700" text-anchor="middle" opacity="1">分享出口（外部可见）</text>
+<text x="565.0" y="914" font-size="10.5" fill="#6d6d75" font-weight="400" text-anchor="middle" opacity="1">一次性签名链接</text>
+<text x="314" y="938" font-size="10.5" fill="#6d6d75" font-weight="400" text-anchor="start" opacity="1">muse.ai/s/<code> 产物页</text>
+<text x="314" y="951" font-size="10.5" fill="#6d6d75" font-weight="400" text-anchor="start" opacity="1">muse.ai/share/m/<id> 消息页</text>
+<text x="314" y="964" font-size="10.5" fill="#6d6d75" font-weight="400" text-anchor="start" opacity="1">muse.ai/peer/accept# 邀请</text>
+<text x="318" y="962" font-size="10.5" fill="#8a6a3b" font-weight="400" text-anchor="start" opacity="1">别人拿到链接能看、但不能改参数；过期即失效</text>
+<rect x="1220" y="160" width="640" height="880" rx="18" fill="#faf7ff" stroke="#e3d6f7"/>
+<text x="1244" y="194" font-size="14" fill="#6a3bb3" font-weight="700" text-anchor="start" opacity="1">云端（有完整上下文，做全部判断）</text>
+<rect x="1260" y="240" width="560" height="170" rx="14" fill="#fff" stroke="#6a3bb3" stroke-width="1.5"/>
+<text x="1540.0" y="266" font-size="13" fill="#6a3bb3" font-weight="700" text-anchor="middle" opacity="1">Agent 层</text>
+<text x="1540.0" y="284" font-size="10.5" fill="#6d6d75" font-weight="400" text-anchor="middle" opacity="1">42 个 RPC · 130 个卡片类型</text>
+<text x="1274" y="308" font-size="10.5" fill="#6d6d75" font-weight="400" text-anchor="start" opacity="1">chat.stream / client.invoke / client.invoke.result</text>
+<text x="1274" y="321" font-size="10.5" fill="#6d6d75" font-weight="400" text-anchor="start" opacity="1">client.register_capabilities（按能力裁工具）</text>
+<text x="1274" y="334" font-size="10.5" fill="#6d6d75" font-weight="400" text-anchor="start" opacity="1">approvals.snapshot · agent.status · 数据源接收</text>
+<text x="1274" y="347" font-size="10.5" fill="#6d6d75" font-weight="400" text-anchor="start" opacity="1">Noise 隧道 + 主机证明校验</text>
+<text x="1280" y="430" font-size="10.5" fill="#6a3bb3" font-weight="400" text-anchor="start" opacity="1">决定：说不说、调不调、要不要问人、什么时候问</text>
+<rect x="1260" y="480" width="560" height="120" rx="14" fill="#f7f2ff" stroke="#6a3bb3" stroke-width="1.5"/>
+<text x="1540.0" y="506" font-size="13" fill="#6a3bb3" font-weight="700" text-anchor="middle" opacity="1">判断与节奏</text>
+<text x="1540.0" y="524" font-size="10.5" fill="#6d6d75" font-weight="400" text-anchor="middle" opacity="1">四档开口强度</text>
+<text x="1274" y="548" font-size="10.5" fill="#6d6d75" font-weight="400" text-anchor="start" opacity="1">silent / in_chat / notify / announce</text>
+<text x="1274" y="561" font-size="10.5" fill="#6d6d75" font-weight="400" text-anchor="start" opacity="1">按消息分桶的流（可多条并行）</text>
+<text x="1274" y="574" font-size="10.5" fill="#6d6d75" font-weight="400" text-anchor="start" opacity="1">超时、重试与降级的裁决</text>
+<text x="1280" y="618" font-size="10.5" fill="#6a3bb3" font-weight="400" text-anchor="start" opacity="1">这一层是产品感的来源，也是唯一知道「上次聊到哪」的地方</text>
+<rect x="1260" y="700" width="270" height="140" rx="14" fill="#fff" stroke="#0b57c4" stroke-width="1.5"/>
+<text x="1395.0" y="726" font-size="13" fill="#0b57c4" font-weight="700" text-anchor="middle" opacity="1">推送通道</text>
+<text x="1395.0" y="744" font-size="10.5" fill="#6d6d75" font-weight="400" text-anchor="middle" opacity="1">FCM / APNs</text>
+<text x="1274" y="768" font-size="10.5" fill="#6d6d75" font-weight="400" text-anchor="start" opacity="1">App 不在场时兜底</text>
+<text x="1274" y="781" font-size="10.5" fill="#6d6d75" font-weight="400" text-anchor="start" opacity="1">通知通道分级</text>
+<text x="1274" y="794" font-size="10.5" fill="#6d6d75" font-weight="400" text-anchor="start" opacity="1">打开回执</text>
+<rect x="1550" y="700" width="270" height="140" rx="14" fill="#fff8ec" stroke="#8a5a12" stroke-width="1.5"/>
+<text x="1685.0" y="726" font-size="13" fill="#8a5a12" font-weight="700" text-anchor="middle" opacity="1">分享与身份</text>
+<text x="1685.0" y="744" font-size="10.5" fill="#6d6d75" font-weight="400" text-anchor="middle" opacity="1">签名 · 公钥</text>
+<text x="1564" y="768" font-size="10.5" fill="#6d6d75" font-weight="400" text-anchor="start" opacity="1">handoff 一次性令牌</text>
+<text x="1564" y="781" font-size="10.5" fill="#6d6d75" font-weight="400" text-anchor="start" opacity="1">分享页校验</text>
+<text x="1564" y="794" font-size="10.5" fill="#6d6d75" font-weight="400" text-anchor="start" opacity="1">设备配对与解绑</text>
+<rect x="1260" y="870" width="560" height="120" rx="14" fill="#f1f1f3" stroke="#4a4a4e" stroke-width="1.5"/>
+<text x="1540.0" y="896" font-size="13" fill="#4a4a4e" font-weight="700" text-anchor="middle" opacity="1">模型与记忆</text>
+<text x="1540.0" y="914" font-size="10.5" fill="#6d6d75" font-weight="400" text-anchor="middle" opacity="1">上下文 · MEMORY.md / GOALS.md</text>
+<text x="1274" y="938" font-size="10.5" fill="#6d6d75" font-weight="400" text-anchor="start" opacity="1">工具说明写给模型看：何时必须调、超时别重发</text>
+<text x="1274" y="951" font-size="10.5" fill="#6d6d75" font-weight="400" text-anchor="start" opacity="1">拒绝结果以「降级语义」回给模型</text>
+<text x="1274" y="964" font-size="10.5" fill="#6d6d75" font-weight="400" text-anchor="start" opacity="1">长期记忆按预算拼进上下文</text>
+<text x="1280" y="1008" font-size="10.5" fill="#6d6d75" font-weight="400" text-anchor="start" opacity="1">模型只知道当前环境真能做什么——靠能力快照过滤，不靠自觉</text>
+<path d="M 530 315 C 895.0 315, 895.0 315, 1260 315" fill="none" stroke="#9aa0a6" stroke-width="1.6" marker-end="url(#a)"/>
+<text x="895.0" y="307.0" font-size="10.5" fill="#6d6d75" font-weight="500" text-anchor="middle" opacity="1">WSS + Noise 握手 + 主机证明</text>
+<path d="M 1260 350 C 895.0 350, 895.0 380, 530 380" fill="none" stroke="#9aa0a6" stroke-width="1.6" stroke-dasharray="6 5" marker-end="url(#a)"/>
+<text x="895.0" y="357.0" font-size="10.5" fill="#6d6d75" font-weight="500" text-anchor="middle" opacity="1">流式回执 / 工具调用（带 requestId）</text>
+<path d="M 415 390 C 415.0 390, 415.0 480, 415 480" fill="none" stroke="#9aa0a6" stroke-width="1.6" marker-end="url(#a)"/>
+<text x="415.0" y="427.0" font-size="10.5" fill="#6d6d75" font-weight="500" text-anchor="middle" opacity="1">租 VM（lease + 档位）</text>
+<path d="M 1260 760 C 895.0 760, 895.0 930, 530 930" fill="none" stroke="#9aa0a6" stroke-width="1.6" stroke-dasharray="6 5" marker-end="url(#a)"/>
+<text x="895.0" y="837.0" font-size="10.5" fill="#6d6d75" font-weight="500" text-anchor="middle" opacity="1">推送兜底（App 不在场时）</text>
+<path d="M 830 315 C 1045.0 315, 1045.0 300, 1260 300" fill="none" stroke="#9aa0a6" stroke-width="1.6" marker-end="url(#a)"/>
+<text x="1045.0" y="299.5" font-size="10.5" fill="#6d6d75" font-weight="500" text-anchor="middle" opacity="1">节点注册：platform / 能力清单</text>
+<path d="M 830 890 C 1190.0 890, 1190.0 840, 1550 840" fill="none" stroke="#9aa0a6" stroke-width="1.6" stroke-dasharray="6 5" marker-end="url(#a)"/>
+<text x="1190.0" y="857.0" font-size="10.5" fill="#6d6d75" font-weight="500" text-anchor="middle" opacity="1">分享 / 交棒（一次性签名链接）</text>
+<path d="M 300 315 C 270.0 315, 270.0 900, 240 900" fill="none" stroke="#9aa0a6" stroke-width="1.6" marker-end="url(#a)"/>
+<path d="M 300 340 C 200 420, 200 780, 300 900" fill="none" stroke="#c8c8ce" stroke-width="1.4" stroke-dasharray="4 4" marker-end="url(#a)"/>
+<text x="168" y="620" font-size="10.5" fill="#82828a" font-weight="400" text-anchor="middle" opacity="1">本地读写不出网</text>
+<rect x="40" y="1060" width="1820" height="0" fill="none"/>
+<rect x="40" y="1060" width="1820" height="86" rx="14" fill="#f3f4f5" stroke="#e9eaeb"/>
+<text x="64" y="1090" font-size="12.5" fill="#111112" font-weight="700" text-anchor="start" opacity="1">三条硬规则：</text>
+<text x="160" y="1090" font-size="12.5" fill="#4a4a4e" font-weight="400" text-anchor="start" opacity="1">① 判断只在云：设备递材料，不解释材料。  ② VM 可弃：脏活、登录态、装包都不进本机。  ③ 跨边界必验身：握手、证明、签名令牌，缺一不放行。</text>
+<text x="64" y="1116" font-size="11.5" fill="#7c7c84" font-weight="400" text-anchor="start" opacity="1">对应代码：nodes/datasource（材料）、gateway/*（隧道与闸门）、confidentialvm（租约）、handoff（令牌）、vmbrowser（noVNC 与 takeover）。</text>
+</svg>
