@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="zh-CN">
+<head><meta charset="utf-8"><title>Muse 链路图</title>
+<style>
+  body{margin:0;background:#fcfcfc;font:14px/1.6 -apple-system,"Segoe UI","PingFang SC",sans-serif;color:#111}
+  .bar{position:sticky;top:0;background:#fff;border-bottom:1px solid #e9eaeb;padding:10px 16px;display:flex;gap:12px;align-items:center;z-index:9}
+  .bar b{font-size:13px}
+  .bar button{border:1px solid #e9eaeb;background:#f3f4f5;border-radius:999px;padding:4px 12px;cursor:pointer;font-size:12px}
+  .wrap{padding:16px}
+  img{display:block;max-width:none;background:#fcfcfc}
+  .hint{color:#8e9093;font-size:12px;margin-left:auto}
+</style></head>
+<body>
+<div class="bar">
+  <b>链路图</b>
+  <button onclick="z(1.1)">放大</button>
+  <button onclick="z(0.9)">缩小</button>
+  <button onclick="z(1,true)">原始</button>
+  <span class="hint">滚轮横向拖动可平移；灰字是"为什么"</span>
+</div>
+<div class="wrap"><img id="i" src="flow-1.svg" alt="链路图"></div>
+<script>
+  let k = 1;
+  const i = document.getElementById('i');
+  function z(d, reset){ k = reset ? 1 : Math.min(2.5, Math.max(0.4, k*d)); i.style.transform = `scale(${k})`; i.style.transformOrigin = 'top left'; }
+</script>
+</body></html>
