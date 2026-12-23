@@ -1,0 +1,253 @@
+
+
+<tool_call>
+<function=create_file>
+<parameter=path>
+index.html
+</parameter>
+<parameter=content>
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Aeos 线程图</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<style>
+  body { font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif; }
+</style>
+</head>
+<body class="bg-[#f6f7f9] text-gray-800 antialiased">
+
+  <!-- Top bar -->
+  <header class="bg-white border-b border-gray-200 h-11 px-5 flex items-center gap-6 text-[13px] select-none">
+    <div class="font-bold text-[15px] text-gray-900 tracking-tight">Aeos 线程图</div>
+    <nav class="flex items-center gap-5 text-gray-500">
+      <a href="#" class="hover:text-gray-800">树状全局架构</a>
+      <a href="#" class="hover:text-gray-800">节点 / 消息流</a>
+      <a href="#" class="text-blue-600 font-medium">多设备架构</a>
+    </nav>
+    <div class="flex items-center gap-2 ml-2">
+      <button class="px-2.5 py-0.5 rounded border border-gray-300 text-gray-600 text-[12px] hover:bg-gray-50">放大</button>
+      <button class="px-2.5 py-0.5 rounded border border-gray-300 text-gray-600 text-[12px] hover:bg-gray-50">缩小</button>
+    </div>
+    <div class="ml-auto text-[12px] text-gray-400">可拖拽缩放，滚轮为 “为什么”</div>
+  </header>
+
+  <!-- Main -->
+  <main class="max-w-5xl mx-auto px-8 pt-6 pb-16">
+
+    <div class="text-[12px] text-gray-500 mb-2">图 3 · 多设备架构（信任边界 / 权限 / 交互）</div>
+    <h1 class="text-[26px] font-bold text-gray-900 mb-2">多设备架构：谁下判断、谁动字、数据往哪走</h1>
+    <p class="text-[13px] text-gray-500 leading-relaxed mb-6 max-w-3xl">
+      手机只表达意图，桌面执行自己名下节点。VM 是一次性事务，判断权在云，
+      回滚在代码里。跨界去的东西都要被验证。
+    </p>
+
+    <!-- Diagram card -->
+    <div class="bg-white rounded-xl border border-gray-200 shadow-sm overflow-hidden">
+      <div class="relative" style="width:1000px; height:560px;">
+
+        <!-- dashed group: your devices -->
+        <div class="absolute border-2 border-dashed border-blue-300 rounded-lg" style="left:0; top:24px; width:490px; height:252px;">
+          <div class="absolute text-[12px] font-medium text-blue-600" style="left:10px; top:4px;">
+            你的设备（每个都是独立节点，可撤销 / 拒绝授权）
+          </div>
+        </div>
+
+        <!-- phone box -->
+        <div class="absolute bg-blue-50 border border-blue-400 rounded-lg shadow-sm px-4 py-3"
+             style="left:28px; top:64px; width:212px; height:196px;">
+          <div class="text-[13px] font-semibold text-blue-700">手机（主控）</div>
+          <div class="text-[10px] text-blue-400 mb-2">手机端 / 本地主控</div>
+          <ul class="space-y-1.5 text-[11px] text-gray-600">
+            <li>身份 / 密钥</li>
+            <li>UI 渲染</li>
+            <li>语音 / 摄像头</li>
+            <li>授权 · 否决</li>
+            <li>意图 → 操作</li>
+            <li>可撤销 / 暂停</li>
+          </ul>
+        </div>
+
+        <!-- desktop box -->
+        <div class="absolute bg-amber-50 border border-amber-400 rounded-lg shadow-sm px-4 py-3"
+             style="left:332px; top:52px; width:240px; height:160px;">
+          <div class="text-[13px] font-semibold text-amber-800">桌面节点</div>
+          <div class="text-[10px] text-amber-500 mb-2">桌面端 / 本地桌面</div>
+          <ul class="space-y-1.5 text-[11px] text-gray-600">
+            <li>代理 / 执行</li>
+            <li>文件操作</li>
+            <li>本地外设</li>
+            <li>权限 / 审批</li>
+          </ul>
+        </div>
+
+        <!-- cloud box (partially clipped) -->
+        <div class="absolute bg-purple-50 border border-purple-400 rounded-l-lg shadow-sm px-4 py-3"
+             style="left:772px; top:80px; width:238px; height:170px;">
+          <div class="text-[13px] font-semibold text-purple-700">云端</div>
+          <div class="text-[10px] text-purple-400 mb-2">推理 / 存储</div>
+          <ul class="space-y-1.5 text-[11px] text-gray-600">
+            <li>模型推理</li>
+            <li>数据湖</li>
+            <li>审计日志</li>
+          </ul>
+        </div>
+
+        <!-- VM box -->
+        <div class="absolute bg-green-50 border border-green-400 rounded-lg shadow-sm px-4 py-3"
+             style="left:250px; top:330px; width:380px; height:185px;">
+          <div class="text-center text-[13px] font-semibold text-green-800 mb-2">VM（一次性事务）</div>
+          <ul class="space-y-1.5 text-[11px] text-gray-600">
+            <li>运行环境：本地 / 云端</li>
+            <li>本地：Docker / Firecracker · 云端：隔离容器</li>
+            <li>创建者 / 生命周期</li>
+            <li>快照 / 回滚</li>
+            <li>销毁 · 快照</li>
+          </ul>
+        </div>
+
+        <!-- arrows -->
+        <svg class="absolute inset-0 pointer-events-none" width="1000" height="560">
+          <defs>
+            <marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto">
+              <path d="M0,0 L8,4 L0,8 Z" fill="#94a3b8"></path>
+            </marker>
+          </defs>
+          <path d="M240,140 C262,128 296,110 322,105" fill="none" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="5 4" marker-end="url(#arrow)"></path>
+          <path d="M572,120 C640,112 700,116 762,120" fill="none" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="5 4" marker-end="url(#arrow)"></path>
+          <path d="M140,250 C160,292 200,332 252,360" fill="none" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="5 4" marker-end="url(#arrow)"></path>
+          <path d="M630,380 C690,352 720,280 768,220" fill="none" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="5 4" marker-end="url(#arrow)"></path>
+        </svg>
+
+        <!-- edge labels -->
+        <div class="absolute text-[11px] text-gray-500" style="left:120px; top:290px;">R VM（快照 + 恢复）</div>
+        <div class="absolute text-[11px] text-gray-500" style="left:598px; top:92px;">LVM / Home 网关</div>
+        <div class="absolute text-[11px] text-gray-500" style="left:690px; top:296px;">审计
+
+<tool_call>
+<function=create_file>
+<parameter=path>
+index.html
+</parameter>
+<parameter=content>
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Aeos 线程图</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<style>
+  body { font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif; }
+</style>
+</head>
+<body class="bg-[#f6f7f9] text-gray-800 antialiased">
+
+  <!-- Top bar -->
+  <header class="bg-white border-b border-gray-200 h-11 px-5 flex items-center gap-6 text-[13px] select-none">
+    <div class="font-bold text-[15px] text-gray-900 tracking-tight">Aeos 线程图</div>
+    <nav class="flex items-center gap-5 text-gray-500">
+      <a href="#" class="hover:text-gray-800">树状全局架构</a>
+      <a href="#" class="hover:text-gray-800">节点 / 消息流</a>
+      <a href="#" class="text-blue-600 font-medium">多设备架构</a>
+    </nav>
+    <div class="flex items-center gap-2 ml-2">
+      <button class="px-2.5 py-0.5 rounded border border-gray-300 text-gray-600 text-[12px] hover:bg-gray-50">放大</button>
+      <button class="px-2.5 py-0.5 rounded border border-gray-300 text-gray-600 text-[12px] hover:bg-gray-50">缩小</button>
+    </div>
+    <div class="ml-auto text-[12px] text-gray-400">可拖拽缩放，滚轮为 “为什么”</div>
+  </header>
+
+  <!-- Main -->
+  <main class="max-w-5xl mx-auto px-8 pt-6 pb-16">
+
+    <div class="text-[12px] text-gray-500 mb-2">图 3 · 多设备架构（信任边界 / 权限 / 交互）</div>
+    <h1 class="text-[26px] font-bold text-gray-900 mb-2">多设备架构：谁下判断、谁动字、数据往哪走</h1>
+    <p class="text-[13px] text-gray-500 leading-relaxed mb-6 max-w-3xl">
+      手机只表达意图，桌面执行自己名下节点。VM 是一次性事务，判断权在云，
+      回滚在代码里。跨界去的东西都要被验证。
+    </p>
+
+    <!-- Diagram card -->
+    <div class="bg-white rounded-xl border border-gray-200 shadow-sm overflow-hidden">
+      <div class="relative" style="width:1000px; height:560px;">
+
+        <!-- dashed group: your devices -->
+        <div class="absolute border-2 border-dashed border-blue-300 rounded-lg" style="left:0; top:24px; width:490px; height:252px;">
+          <div class="absolute text-[12px] font-medium text-blue-600" style="left:10px; top:4px;">
+            你的设备（每个都是独立节点，可撤销 / 拒绝授权）
+          </div>
+        </div>
+
+        <!-- phone box -->
+        <div class="absolute bg-blue-50 border border-blue-400 rounded-lg shadow-sm px-4 py-3"
+             style="left:28px; top:64px; width:212px; height:196px;">
+          <div class="text-[13px] font-semibold text-blue-700">手机（主控）</div>
+          <div class="text-[10px] text-blue-400 mb-2">手机端 / 本地主控</div>
+          <ul class="space-y-1.5 text-[11px] text-gray-600">
+            <li>身份 / 密钥</li>
+            <li>UI 渲染</li>
+            <li>语音 / 摄像头</li>
+            <li>授权 · 否决</li>
+            <li>意图 → 操作</li>
+            <li>可撤销 / 暂停</li>
+          </ul>
+        </div>
+
+        <!-- desktop box -->
+        <div class="absolute bg-amber-50 border border-amber-400 rounded-lg shadow-sm px-4 py-3"
+             style="left:332px; top:52px; width:240px; height:160px;">
+          <div class="text-[13px] font-semibold text-amber-800">桌面节点</div>
+          <div class="text-[10px] text-amber-500 mb-2">桌面端 / 本地桌面</div>
+          <ul class="space-y-1.5 text-[11px] text-gray-600">
+            <li>代理 / 执行</li>
+            <li>文件操作</li>
+            <li>本地外设</li>
+            <li>权限 / 审批</li>
+          </ul>
+        </div>
+
+        <!-- cloud box (partially clipped) -->
+        <div class="absolute bg-purple-50 border border-purple-400 rounded-l-lg shadow-sm px-4 py-3"
+             style="left:772px; top:80px; width:238px; height:170px;">
+          <div class="text-[13px] font-semibold text-purple-700">云端</div>
+          <div class="text-[10px] text-purple-400 mb-2">推理 / 存储</div>
+          <ul class="space-y-1.5 text-[11px] text-gray-600">
+            <li>模型推理</li>
+            <li>数据湖</li>
+            <li>审计日志</li>
+          </ul>
+        </div>
+
+        <!-- VM box -->
+        <div class="absolute bg-green-50 border border-green-400 rounded-lg shadow-sm px-4 py-3"
+             style="left:250px; top:330px; width:380px; height:185px;">
+          <div class="text-center text-[13px] font-semibold text-green-800 mb-2">VM（一次性事务）</div>
+          <ul class="space-y-1.5 text-[11px] text-gray-600">
+            <li>运行环境：本地 / 云端</li>
+            <li>本地：Docker / Firecracker · 云端：隔离容器</li>
+            <li>创建者 / 生命周期</li>
+            <li>快照 / 回滚</li>
+            <li>销毁 · 快照</li>
+          </ul>
+        </div>
+
+        <!-- arrows -->
+        <svg class="absolute inset-0 pointer-events-none" width="1000" height="560">
+          <defs>
+            <marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto">
+              <path d="M0,0 L8,4 L0,8 Z" fill="#94a3b8"></path>
+            </marker>
+          </defs>
+          <path d="M240,140 C262,128 296,110 322,105" fill="none" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="5 4" marker-end="url(#arrow)"></path>
+          <path d="M572,120 C640,112 700,116 762,120" fill="none" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="5 4" marker-end="url(#arrow)"></path>
+          <path d="M140,250 C160,292 200,332 252,360" fill="none" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="5 4" marker-end="url(#arrow)"></path>
+          <path d="M630,380 C690,352 720,280 768,220" fill="none" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="5 4" marker-end="url(#arrow)"></path>
+        </svg>
+
+        <!-- edge labels -->
+        <div class="absolute text-[11px] text-gray-500" style="left:120px; top:290px;">R VM（快照 + 恢复）</div>
+        <div class="absolute text-[11px] text-gray-500" style="left:598px; top:92px;">LVM / Home 网关</div>
+        <div class="absolute text-[11px] text-gray-500" style="left:690px; top:296px;">审计Variant generation complete
